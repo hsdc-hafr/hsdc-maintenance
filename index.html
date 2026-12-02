@@ -149,7 +149,7 @@ window.OFFICIAL={"contracts":[{"t":"عقد صيانة وإصلاح الأجهز�
 try{document.getElementById('static').remove();document.getElementById('app').hidden=false;}catch(e){}
 const S=[
 {id:'contracts',name:'عقد الصيانة',official:true,intro:'عقد صيانة وإصلاح الأجهزة الطبية في المنشآت الصحية بحفر الباطن.',items:[]},
-{id:'evals',name:'تقييم شركة الرواق',official:true,intro:'تقييم أداء شركة الرواق الأخضر الشهري في مركز طب الأسنان التخصصي، من الأحدث للأقدم.',items:[]}
+{id:'evals',name:'تقييم العقود',official:true,intro:'تقييم أداء الشركات المتعاقدة الشهري في مركز طب الأسنان التخصصي، من الأحدث للأقدم.',items:[]}
 ];
 for(const x of S)if(window.OFFICIAL&&OFFICIAL[x.id])x.items=OFFICIAL[x.id];
 const $=s=>document.querySelector(s);
